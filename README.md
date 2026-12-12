@@ -11,16 +11,20 @@ When you tap your card for a beer at a festival, get your QR scanned at a concer
 Every task takes the same route. No shortcuts, not even for "urgent" ones.
 
 ```mermaid
-flowchart LR
-    A["🎫 Task lands<br/>in Jira"] --> B["🔍 Data first<br/>logs, reports, real orders"]
-    B --> C["🌿 Feature branch"]
-    C --> D["🧪 Try it locally<br/>against a mock API"]
-    D --> E["📬 PR → development"]
-    E --> F["🧑‍🔬 Verify on the<br/>test environment"]
-    F --> G["📬 PR → beta"]
-    G --> H["📬 PR → master"]
-    H --> I["🏟️ Live test<br/>at the venue"]
-    I --> J["🧹 Close +<br/>branch cleanup"]
+flowchart TB
+    subgraph S1["① Understand & build"]
+        direction LR
+        A["🎫 Task lands<br/>in Jira"] --> B["🔍 Data first<br/>logs, reports, real orders"] --> C["🌿 Feature<br/>branch"] --> D["🧪 Try it locally<br/>against a mock API"]
+    end
+    subgraph S2["② Ship through the environments"]
+        direction LR
+        E["📬 PR →<br/>development"] --> F["🧑‍🔬 Verify on the<br/>test environment"] --> G["📬 PR →<br/>beta"] --> H["📬 PR →<br/>master"]
+    end
+    subgraph S3["③ Go live"]
+        direction LR
+        I["🏟️ Live test<br/>at the venue"] --> J["🧹 Close +<br/>branch cleanup"]
+    end
+    S1 --> S2 --> S3
 ```
 
 ---
