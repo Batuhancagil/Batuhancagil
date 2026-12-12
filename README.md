@@ -5,7 +5,8 @@
 <p align="center">
   <b>The gate scans your QR. The bar takes your card. The table takes your order.</b><br/>
   I help build the software behind those moments at <a href="https://github.com/EventPayPro">EventPayPro</a>.<br/>
-  AI-native product &amp; project manager by title, agentic engineer by habit: I contribute code across the admin panel, API and mobile web.
+  AI-native product &amp; project manager by title, agentic engineer by habit.<br/>
+  I contribute code across the admin panel, API and mobile web.
 </p>
 
 ---
