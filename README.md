@@ -1,94 +1,72 @@
-# Hi, I'm Batuhan 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Batuhan Cagil, full-stack developer at EventPayPro. Tickets at the gate, payments at the bar, QR orders at the table." />
+</p>
 
-When you tap your card for a beer at a festival, get your QR scanned at a concert gate, or scan the QR on your table to order and pay right away, part of the system behind it went through my hands. I work **full-stack** at **[EventPayPro](https://github.com/EventPayPro)**, across the admin panel, the API and the mobile web app.
-
-> Code isn't really tested on localhost. It's tested in a festival queue of 5,000 people. 🎪
-
----
-
-## 🎢 The life of a task
-
-Every task takes the same route. No shortcuts, not even for "urgent" ones.
-
-```mermaid
-flowchart TB
-    subgraph S1["① Understand & build"]
-        direction LR
-        A["🎫 Task lands<br/>in Jira"] --> B["🔍 Data first<br/>logs, reports, real orders"] --> C["🌿 Feature<br/>branch"] --> D["🧪 Try it locally<br/>against a mock API"]
-    end
-    subgraph S2["② Ship through the environments"]
-        direction LR
-        E["📬 PR →<br/>development"] --> F["🧑‍🔬 Verify on the<br/>test environment"] --> G["📬 PR →<br/>beta"] --> H["📬 PR →<br/>master"]
-    end
-    subgraph S3["③ Go live"]
-        direction LR
-        I["🏟️ Live test<br/>at the venue"] --> J["🧹 Close +<br/>branch cleanup"]
-    end
-    S1 --> S2 --> S3
-```
+<p align="center">
+  <b>The gate scans your QR. The bar takes your card. The table takes your order.</b><br/>
+  I build the software behind those moments at <a href="https://github.com/EventPayPro">EventPayPro</a>, full-stack: admin panel, API and mobile web.
+</p>
 
 ---
 
-## 📜 House rules
+### 🎤 Soundcheck
 
-| # | Rule | Why |
-|---|---|---|
-| 1 | **No direct pushes to environment branches.** Branch → PR → merge, no exceptions. | Every story that starts with "it's just one line" ends badly. |
-| 2 | **Evidence before code.** No guessing: a log line, a report row, a real order. | Half of all bugs confess once you ask the right question. |
-| 3 | **Before / after.** Every UI change is shown side by side, with the same content. | "I think it looks better" is not evidence. |
-| 4 | **Build what's needed today.** If it's needed tomorrow, build it tomorrow. | Nobody wants to maintain an abstraction nobody asked for. |
-| 5 | **Be gentle with external APIs.** No polling every second; cache, then fetch only what changed. | POS systems get tired too. 🫠 |
-| 6 | **A status update has two headings:** *Open (on us)* and *In progress (on others)*. | Nobody reads a long status report. |
-| 7 | **Clean up when a task closes.** Worktrees, branches, notes, after checking no commit gets lost. | Clean desk, clear head. |
+Picture a festival night. The bar queue is long, the music is loud, and one card terminal says *"terminal not found."*
 
----
+Nobody in that queue cares about my pull request. They want a drink. So I don't guess. I read the logs, find the real order, fix it on a branch, and walk the fix through three environments before it goes back on stage.
 
-## ⏱️ A weekday (roughly)
+That's the job. Here's how the show runs. 👇
 
-```yaml
-09:00  ☕  Scan Jira, write the "Open (on us)" list
-09:30  🔍  Check yesterday's field issue against real data
-11:00  🌿  Branch, code, try it against a mock API
-14:00  📬  PR × 3  (development → beta → master)
-16:00  📟  Message from the venue: "terminal not found" → dive into the logs
-17:30  🧾  Invoices, reports, reconciliation: down to the last cent
-18:30  🧹  Clean up closed tasks, write tomorrow's list
-```
+### 🎟️ The lineup
 
----
+<p align="center">
+  <img src="assets/lineup.svg" width="100%" alt="The house rules tour lineup. Headliners: Evidence before code. Branch, PR, merge. Before and after. Also: build what's needed today, be gentle with APIs, two-heading status updates, clean up after the show. Special guest: Claude Code." />
+</p>
 
-## 📊 Scoreboard: the last 4 months *(Aug → Dec 2026)*
+<details>
+<summary>Read the lineup as text</summary>
 
-```
-Pull requests  ██████████████████████████████  585
-  Admin panel  ███████████████                 302
-  Mobile web   █████████                       178
-  API          █████                           105
-Tasks          ██████                          116
-Busiest month  November: 202 PRs in one month 🔥
-```
-
-**Where the time went:** ticketing · wallets & payments · POS and hotel system integrations · e-invoicing · revenue and ticket reports · scan-to-order & pay
-
----
-
-## 🧰 Toolbox
-
-**Work:** React · Redux · Tailwind · PHP / Laravel · PostgreSQL · REST integrations (POS, PMS, payments, e-invoicing)<br/>
-**After hours:** TypeScript · Next.js · Python · Railway<br/>
-**Sidekick:** [Claude Code](https://claude.com/claude-code). It learned my house rules too: it doesn't push to environment branches either. 🤖
-
----
-
-## 🛠️ After hours
-
-| Project | What it does |
+| Rule | Why |
 |---|---|
-| [private-tutoring-v2](https://github.com/Batuhancagil/private-tutoring-v2) | A dashboard for private tutors: students, lessons and curriculum |
-| [suadiye-kurek-bot](https://github.com/Batuhancagil/suadiye-kurek-bot) | An auto-booking bot that grabs rowing class spots 🚣 (writing a bot beats setting an alarm) |
-| [pathfinder-manager-v2](https://github.com/Batuhancagil/pathfinder-manager-v2) | Pathfinder 2e character and session manager 🎲 |
-| [btk-tennis-league](https://github.com/Batuhancagil/btk-tennis-league) | League management for a tennis club 🎾 |
+| **Evidence before code.** No guessing: a log line, a report row, a real order. | Half of all bugs confess once you ask the right question. |
+| **Branch → PR → merge.** No direct pushes to environment branches, no exceptions. | Every story that starts with "it's just one line" ends badly. |
+| **Before / after.** Every UI change is shown side by side, with the same content. | "I think it looks better" is not evidence. |
+| **Build what's needed today.** If it's needed tomorrow, build it tomorrow. | Nobody wants to maintain an abstraction nobody asked for. |
+| **Be gentle with external APIs.** No polling every second; cache, then fetch only what changed. | POS systems get tired too. |
+| **Two-heading status updates:** *Open (on us)* and *In progress (on others)*. | Nobody reads a long status report. |
+| **Clean up after the show.** Worktrees, branches, notes, after checking no commit gets lost. | Clean desk, clear head. |
+
+</details>
+
+### 🗺️ The route
+
+Every task walks the same path. No shortcuts, not even for "urgent" ones.
+
+<p align="center">
+  <img src="assets/route.svg" width="100%" alt="The route every task takes, in ten stops: task lands in Jira, data first, feature branch, try it locally against a mock API, PR to development, verify on the test environment, PR to beta, PR to master, live test at the venue, close the task and clean up. Then showtime." />
+</p>
+
+### ⏱️ Set times
+
+<p align="center">
+  <img src="assets/settimes.svg" width="100%" alt="A weekday as a festival timetable: 09:00 scan Jira, 09:30 check yesterday's field issue against real data, 11:00 branch and code, 14:00 three PRs, 16:00 the venue says terminal not found, 17:30 invoices and reports, 18:30 clean up and plan tomorrow." />
+</p>
+
+### 🎫 Tour stats
+
+<p align="center">
+  <img src="assets/ticket.svg" width="100%" alt="Ticket stub, August to December 2026: 585 pull requests, 116 tasks, 202 pull requests in November. Admin panel 302, mobile web 178, API 105." />
+</p>
+
+### 🎪 Side stages
+
+After hours I build small things for the people around me. They're pinned below.
+
+🎲 a virtual tavern for tabletop RPG nights · 📚 two tools for tutors and exam coaching · 🚣 a bot that books the 07:00 rowing class the second it opens · 🎾 a league app for a tennis club
 
 ---
 
-<sub>This page took the same route: draft, approval, then ship. ✅</sub>
+<p align="center">
+  <b>Building something for events, tickets or payments?</b> My email's in the sidebar. 📬<br/>
+  <sub>No environment branches were harmed in the making of this page.</sub>
+</p>

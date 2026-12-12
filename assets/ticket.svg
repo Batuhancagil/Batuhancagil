@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">The 2026 shipping tour: a ticket stub of stats</title>
+<desc id="d">Admit one, backstage pass, August to December 2026. 585 pull requests, 116 tasks, 202 pull requests in November. Split: admin panel 302, mobile web 178, API 105. Topics: ticketing, wallets and payments, POS and hotel integrations, e-invoicing, reports, scan-to-order.</desc>
+<defs>
+<clipPath id="tk"><path d="M40,20 H664 A16,16 0 0 0 696,20 H860 Q880,20 880,40 V280 Q880,300 860,300 H696 A16,16 0 0 0 664,300 H40 Q20,300 20,280 V40 Q20,20 40,20 Z"/></clipPath>
+<clipPath id="bar"><rect x="50" y="226" width="600" height="12" rx="6"/></clipPath>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".28"/></filter>
+</defs>
+<style>
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-320px)}100%{transform:translateX(1100px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<path d="M40,20 H664 A16,16 0 0 0 696,20 H860 Q880,20 880,40 V280 Q880,300 860,300 H696 A16,16 0 0 0 664,300 H40 Q20,300 20,280 V40 Q20,20 40,20 Z" fill="#FBF6EA" filter="url(#sh)"/>
+<g clip-path="url(#tk)">
+<rect x="20" y="20" width="10" height="280" fill="#0E9F7B"/>
+<text x="50" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="3" fill="#E0367F">ADMIT ONE <tspan fill="#6B6680" font-weight="600">· BACKSTAGE PASS</tspan></text>
+<text x="650" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6B6680">AUG → DEC 2026</text>
+<text x="50" y="104" font-family="'Avenir Next Condensed', 'Arial Narrow', 'Roboto Condensed', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="1" fill="#14122A">THE 2026 SHIPPING TOUR</text>
+<text x="50" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#0E9F7B">585</text>
+<text x="50" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#6B6680">PULL REQUESTS</text>
+<text x="250" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#14122A">116</text>
+<text x="250" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#6B6680">TASKS</text>
+<text x="450" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#E0367F">202</text>
+<text x="450" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#6B6680">PRs IN NOVEMBER 🔥</text>
+<g clip-path="url(#bar)"><rect x="50.0" y="226" width="309.7" height="12" fill="#0E9F7B"/><rect x="359.7" y="226" width="182.6" height="12" fill="#E8930F"/><rect x="542.3" y="226" width="107.7" height="12" fill="#1497B5"/></g>
+<rect x="50" y="250" width="10" height="10" rx="2" fill="#0E9F7B"/><text x="66" y="259.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#14122A">Admin panel <tspan font-weight="800">302</tspan></text><rect x="200.0" y="250" width="10" height="10" rx="2" fill="#E8930F"/><text x="216.0" y="259.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#14122A">Mobile web <tspan font-weight="800">178</tspan></text><rect x="342.8" y="250" width="10" height="10" rx="2" fill="#1497B5"/><text x="358.8" y="259.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#14122A">API <tspan font-weight="800">105</tspan></text>
+<text x="50" y="284" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6B6680">ticketing · wallets &amp; payments · POS &amp; hotel integrations · e-invoicing · reports · scan-to-order</text>
+<line x1="680" y1="42" x2="680" y2="278" stroke="#C9BFA6" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="788" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#6B6680">NO.</text>
+<text x="788" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="800" fill="#14122A">0585</text>
+<rect x="716" y="128" width="1" height="96" fill="#14122A"/><rect x="719" y="128" width="4" height="96" fill="#14122A"/><rect x="725" y="128" width="2" height="96" fill="#14122A"/><rect x="730" y="128" width="2" height="96" fill="#14122A"/><rect x="736" y="128" width="2" height="96" fill="#14122A"/><rect x="740" y="128" width="1" height="96" fill="#14122A"/><rect x="744" y="128" width="2" height="96" fill="#14122A"/><rect x="749" y="128" width="4" height="96" fill="#14122A"/><rect x="755" y="128" width="1" height="96" fill="#14122A"/><rect x="758" y="128" width="2" height="96" fill="#14122A"/><rect x="764" y="128" width="1" height="96" fill="#14122A"/><rect x="767" y="128" width="2" height="96" fill="#14122A"/><rect x="773" y="128" width="2" height="96" fill="#14122A"/><rect x="779" y="128" width="2" height="96" fill="#14122A"/><rect x="785" y="128" width="1" height="96" fill="#14122A"/><rect x="790" y="128" width="1" height="96" fill="#14122A"/><rect x="795" y="128" width="3" height="96" fill="#14122A"/><rect x="801" y="128" width="3" height="96" fill="#14122A"/><rect x="808" y="128" width="1" height="96" fill="#14122A"/><rect x="812" y="128" width="1" height="96" fill="#14122A"/><rect x="815" y="128" width="2" height="96" fill="#14122A"/><rect x="819" y="128" width="2" height="96" fill="#14122A"/><rect x="823" y="128" width="3" height="96" fill="#14122A"/><rect x="829" y="128" width="1" height="96" fill="#14122A"/><rect x="832" y="128" width="2" height="96" fill="#14122A"/><rect x="838" y="128" width="1" height="96" fill="#14122A"/><rect x="843" y="128" width="1" height="96" fill="#14122A"/><rect x="846" y="128" width="2" height="96" fill="#14122A"/>
+<text x="788" y="256" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.5" fill="#6B6680">KEEP THIS STUB</text>
+<g class="shine"><rect x="0" y="20" width="220" height="280" fill="url(#shine)" transform="skewX(-20)" opacity=".7"/></g>
+</g>
+</svg>
