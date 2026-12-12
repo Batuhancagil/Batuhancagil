@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Batuhan Cagil, AI-native product &amp; project manager and agentic engineer at EventPayPro. Tickets at the gate, payments at the bar, QR orders at the table." />
+  <img src="assets/header.svg?v=3" width="100%" alt="Batuhan Cagil, AI-native product &amp; project manager and agentic engineer at EventPayPro. Tickets at the gate, payments at the bar, QR orders at the table." />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ That's **agentic engineering**. Not vibe coding: the agents bring the speed, I b
 ### 🎟️ The lineup
 
 <p align="center">
-  <img src="assets/lineup.svg" width="100%" alt="The agentic engineering tour lineup. Headliners: Evidence before code. Brief like a director. Review every take. Also: ship small, show the before and after, teach the crew once, clean up after the show. The crew: Claude Code, sub-agents, MCP, skills, memory, browser agents. Special guest: the crowd." />
+  <img src="assets/lineup.svg?v=3" width="100%" alt="The agentic engineering tour lineup. Headliners: Evidence before code. Brief like a director. Review every take. Also: ship small, show the before and after, teach the crew once, clean up after the show. The crew: Claude Code, sub-agents, MCP, skills, memory, browser agents. Special guest: the crowd." />
 </p>
 
 <details>
@@ -46,19 +46,19 @@ That's **agentic engineering**. Not vibe coding: the agents bring the speed, I b
 Every idea runs the same five acts. Every loop leaves the crew a little sharper.
 
 <p align="center">
-  <img src="assets/loop.svg" width="100%" alt="The show loop in five acts, with a human conductor in the middle: 1 brief, 2 evidence, 3 build, 4 review, 5 ship and learn. Then it starts again." />
+  <img src="assets/loop.svg?v=3" width="100%" alt="The show loop in five acts, with a human conductor in the middle: 1 brief, 2 evidence, 3 build, 4 review, 5 ship and learn. Then it starts again." />
 </p>
 
 ### ⏱️ A day with the crew
 
 <p align="center">
-  <img src="assets/settimes.svg" width="100%" alt="A day as a festival timetable: agents report in, briefing, parallel sets, the listening room, a surprise from the field handled evidence first, release, and an encore where lessons go into the crew's memory." />
+  <img src="assets/settimes.svg?v=3" width="100%" alt="A day as a festival timetable: agents report in, briefing, parallel sets, the listening room, a surprise from the field handled evidence first, release, and an encore where lessons go into the crew's memory." />
 </p>
 
 ### 🎫 Tour stats
 
 <p align="center">
-  <img src="assets/ticket.svg" width="100%" alt="Ticket stub, August to December 2026: 585 pull requests, 116 tasks, 202 pull requests in November. Pull requests per month: August 107, September 71, October 130, November 202, December 75." />
+  <img src="assets/ticket.svg?v=3" width="100%" alt="Ticket stub, August to December 2026: 585 pull requests, 116 tasks, 202 pull requests in November. Pull requests per month: August 107, September 71, October 130, November 202, December 75." />
 </p>
 
 ### 🎪 Side stages
