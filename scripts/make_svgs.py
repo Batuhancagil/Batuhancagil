@@ -169,12 +169,12 @@ def lineup():
     W, H = 900, 580
     rows = [
         (162, "EVIDENCE BEFORE CODE", 50, INK, 760),
-        (226, "BRANCH → PR → MERGE", 42, GREEN, 640),
-        (282, "BEFORE / AFTER", 34, AMBER, 450),
+        (226, "BRIEF LIKE A DIRECTOR", 42, GREEN, 660),
+        (282, "REVIEW EVERY TAKE", 34, AMBER, 480),
     ]
     pairs = [
-        (334, "BUILD WHAT'S NEEDED TODAY", "BE GENTLE WITH APIs", 19, PINK, 1),
-        (372, "TWO-HEADING STATUS UPDATES", "CLEAN UP AFTER THE SHOW", 16, INK, .82),
+        (334, "SHIP SMALL", "SHOW THE BEFORE / AFTER", 19, PINK, 1),
+        (372, "TEACH THE CREW ONCE", "CLEAN UP AFTER THE SHOW", 16, INK, .82),
     ]
     txt = []
     for y, s, size, col, tl in rows:
@@ -192,8 +192,8 @@ def lineup():
             f'<text x="470" y="{y}" text-anchor="start" {common}>{esc(b)}</text>'
         )
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">The house rules tour: lineup</title>
-<desc id="d">A festival lineup poster of working rules. Headliners: Evidence before code. Branch, PR, merge. Before and after. Then: Build what's needed today. Be gentle with APIs. Two-heading status updates. Clean up after the show. Also on stage: React, Redux, Tailwind, Laravel, PostgreSQL, Next.js, Python, Railway. Special guest: Claude Code.</desc>
+<title id="t">The agentic engineering tour: lineup</title>
+<desc id="d">A festival lineup poster of agentic engineering principles. Headliners: Evidence before code. Brief like a director. Review every take. Then: Ship small. Show the before and after. Teach the crew once. Clean up after the show. The crew: Claude Code, sub-agents, MCP, skills, memory, browser agents. Special guest: the crowd, because every rule starts in a queue.</desc>
 <defs>
 <radialGradient id="g1" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#5B2A86" stop-opacity=".55"/><stop offset="1" stop-color="{PANEL}" stop-opacity="0"/></radialGradient>
 <radialGradient id="g2" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="{GREEN}" stop-opacity=".14"/><stop offset="1" stop-color="{PANEL}" stop-opacity="0"/></radialGradient>
@@ -213,100 +213,112 @@ def lineup():
 {stars(rng, 55, W, H)}
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="17" fill="none" stroke="#2B2B4D"/>
 <rect x="18" y="18" width="{W-36}" height="{H-36}" rx="10" fill="none" stroke="{AMBER}" stroke-opacity=".35" stroke-dasharray="2 6"/>
-<text x="450" y="64" text-anchor="middle" font-family="{SANS}" font-size="14" font-weight="700" letter-spacing="6" fill="{AMBER}">✦  THE HOUSE RULES TOUR  ✦</text>
-<text x="450" y="92" text-anchor="middle" font-family="{SANS}" font-size="12" letter-spacing="3.5" fill="{MUTED}">EVERY WEEKDAY · RAIN OR SHINE · NO SHORTCUTS</text>
+<text x="450" y="64" text-anchor="middle" font-family="{SANS}" font-size="14" font-weight="700" letter-spacing="6" fill="{AMBER}">✦  THE AGENTIC ENGINEERING TOUR  ✦</text>
+<text x="450" y="92" text-anchor="middle" font-family="{SANS}" font-size="12" letter-spacing="3.5" fill="{MUTED}">HUMAN IN THE LOOP · RAIN OR SHINE · NO SHORTCUTS</text>
 <line x1="250" y1="112" x2="650" y2="112" stroke="{MUTED}" stroke-opacity=".35"/>
 <g class="head">{txt[0]}</g>
 {''.join(txt[1:])}
 {''.join(pair_txt)}
 <line x1="120" y1="402" x2="780" y2="402" stroke="{MUTED}" stroke-opacity=".35" stroke-dasharray="3 5"/>
-<text x="450" y="434" text-anchor="middle" font-family="{SANS}" font-size="12" letter-spacing="4" fill="{MUTED}">ALSO ON STAGE</text>
-<text x="450" y="463" text-anchor="middle" font-family="{DISPLAY}" font-size="15" font-weight="700" fill="{INK}" fill-opacity=".85" textLength="700" lengthAdjust="spacing">REACT · REDUX · TAILWIND · LARAVEL · POSTGRESQL · NEXT.JS · PYTHON · RAILWAY</text>
+<text x="450" y="434" text-anchor="middle" font-family="{SANS}" font-size="12" letter-spacing="4" fill="{MUTED}">THE CREW</text>
+<text x="450" y="463" text-anchor="middle" font-family="{DISPLAY}" font-size="15" font-weight="700" fill="{INK}" fill-opacity=".85" textLength="640" lengthAdjust="spacing">CLAUDE CODE · SUB-AGENTS · MCP · SKILLS · MEMORY · BROWSER AGENTS</text>
 <rect x="160" y="494" width="580" height="46" rx="23" fill="{PINK}" fill-opacity=".1" stroke="{PINK}" stroke-opacity=".55"/>
-<text x="450" y="523" text-anchor="middle" font-family="{SANS}" font-size="13" fill="{MUTED}"><tspan font-weight="700" letter-spacing="3" fill="{PINK}">SPECIAL GUEST</tspan><tspan dx="12" font-size="19" font-weight="800" fill="{INK}">CLAUDE CODE</tspan><tspan dx="10">· learned the house rules too</tspan></text>
+<text x="450" y="523" text-anchor="middle" font-family="{SANS}" font-size="13" fill="{MUTED}"><tspan font-weight="700" letter-spacing="3" fill="{PINK}">SPECIAL GUEST</tspan><tspan dx="12" font-size="19" font-weight="800" fill="{INK}">THE CROWD</tspan><tspan dx="10">· every rule starts in a queue</tspan></text>
 </g>
 </svg>
 '''
     write("lineup.svg", svg)
 
 
-# ---------------------------------------------------------------- route map
-def route():
-    W, H = 900, 456
-    xs = [120, 340, 560, 780]
-    ys = [104, 244, 384]
-    stops = [
-        (xs[0], ys[0], "Task lands", "in Jira", CYAN),
-        (xs[1], ys[0], "Data first", "logs, reports, real orders", CYAN),
-        (xs[2], ys[0], "Feature branch", "one task, one branch", CYAN),
-        (xs[3], ys[0], "Try it locally", "against a mock API", CYAN),
-        (xs[3], ys[1], "PR → development", "never a direct push", AMBER),
-        (xs[2], ys[1], "Verify", "on the test environment", AMBER),
-        (xs[1], ys[1], "PR → beta", "second checkpoint", AMBER),
-        (xs[0], ys[1], "PR → master", "into production", AMBER),
-        (xs[0], ys[2], "Live test", "at the venue", PINK),
-        (xs[1], ys[2], "Close the task", "and clean up branches", PINK),
+# ---------------------------------------------------------------- show loop
+def loop():
+    W, H = 900, 480
+    cx, cy, R = 450, 280, 145
+    acts = [
+        (-90, "BRIEF", "a messy ask becomes", "a clear brief", CYAN),
+        (-18, "EVIDENCE", "agents dig into data,", "logs and docs", CYAN),
+        (54, "BUILD", "agents write the code,", "often in parallel", GREEN),
+        (126, "REVIEW", "every take gets", "a human listen", AMBER),
+        (198, "SHIP & LEARN", "ship small, watch the field,", "teach the crew", PINK),
     ]
-    path = (f"M{xs[0]},{ys[0]} H{xs[3]} C870,{ys[0]} 870,{ys[1]} {xs[3]},{ys[1]} "
-            f"H{xs[0]} C30,{ys[1]} 30,{ys[2]} {xs[0]},{ys[2]} H470")
     nodes = []
-    for i, (x, y, a, b, col) in enumerate(stops, 1):
+    for i, (deg, title, l1, l2, col) in enumerate(acts, 1):
+        a = math.radians(deg)
+        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
         nodes.append(
-            f'<circle cx="{x}" cy="{y}" r="24" fill="{col}" opacity=".13"/>'
-            f'<circle cx="{x}" cy="{y}" r="18" fill="{PANEL}" stroke="{col}" stroke-width="2.5"/>'
-            f'<text x="{x}" y="{y+5.5}" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="800" fill="{col}">{i}</text>'
-            f'<text x="{x}" y="{y+42}" text-anchor="middle" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{INK}">{esc(a)}</text>'
-            f'<text x="{x}" y="{y+59}" text-anchor="middle" font-family="{SANS}" font-size="12" fill="{MUTED}">{esc(b)}</text>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="42" fill="{col}" opacity=".12"/>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="32" fill="{PANEL}" stroke="{col}" stroke-width="3"/>'
+            f'<text x="{x:.1f}" y="{y-4:.1f}" text-anchor="middle" font-family="{SANS}" font-size="9" font-weight="700" letter-spacing="2" fill="{MUTED}">ACT</text>'
+            f'<text x="{x:.1f}" y="{y+15:.1f}" text-anchor="middle" font-family="{SANS}" font-size="19" font-weight="800" fill="{col}">{i}</text>'
         )
-    fw = []
-    for cx, cy, col, sc, d in [(700, ys[2]-12, PINK, 1, 0), (800, ys[2]-30, AMBER, .75, -1.1), (856, ys[2]+14, CYAN, .55, -0.6)]:
-        rays = []
-        for k in range(12):
-            ang = k * math.pi / 6
-            x1, y1 = cx + math.cos(ang) * 10 * sc, cy + math.sin(ang) * 10 * sc
-            x2, y2 = cx + math.cos(ang) * 30 * sc, cy + math.sin(ang) * 30 * sc
-            rays.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{col}" stroke-width="2.5" stroke-linecap="round"/>')
-        fw.append(f'<g class="fw" style="transform-origin:{cx}px {cy}px;animation-delay:{d}s">{"".join(rays)}</g>')
+        if deg == -90:
+            lx, anchor, ty = x, "middle", y - 82
+        elif deg in (-18, 54):
+            lx, anchor, ty = x + 50, "start", y - 8
+        else:
+            lx, anchor, ty = x - 50, "end", y - 8
+        nodes.append(
+            f'<text x="{lx:.1f}" y="{ty:.1f}" text-anchor="{anchor}" font-family="{SANS}" font-size="14" font-weight="800" letter-spacing="2" fill="{col}">{esc(title)}</text>'
+            f'<text x="{lx:.1f}" y="{ty+18:.1f}" text-anchor="{anchor}" font-family="{SANS}" font-size="12.5" fill="{INK}" fill-opacity=".85">{esc(l1)}</text>'
+            f'<text x="{lx:.1f}" y="{ty+34:.1f}" text-anchor="{anchor}" font-family="{SANS}" font-size="12.5" fill="{INK}" fill-opacity=".85">{esc(l2)}</text>'
+        )
+    chev = []
+    for deg in (-54, 18, 90, 162, 234):
+        a = math.radians(deg)
+        px, py = cx + R * math.cos(a), cy + R * math.sin(a)
+        tx, ty_ = -math.sin(a), math.cos(a)
+        nx, ny = math.cos(a), math.sin(a)
+        pts = [(px + tx * 8, py + ty_ * 8), (px - tx * 5 + nx * 7, py - ty_ * 5 + ny * 7), (px - tx * 5 - nx * 7, py - ty_ * 5 - ny * 7)]
+        chev.append('<polygon points="' + " ".join(f"{u:.1f},{v:.1f}" for u, v in pts) + f'" fill="{GREEN}"/>')
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">The route every task takes</title>
-<desc id="d">A festival map with ten stops. Backstage, understand and build: 1 task lands in Jira, 2 data first from logs, reports and real orders, 3 feature branch, 4 try it locally against a mock API. The environments, ship it: 5 PR to development, never a direct push, 6 verify on the test environment, 7 PR to beta, 8 PR to master. Main stage, go live: 9 live test at the venue, 10 close the task and clean up branches. Then: showtime.</desc>
-<defs><clipPath id="card"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs>
+<title id="t">The show loop: agentic engineering in five acts</title>
+<desc id="d">A circular stage loop with a human conductor in the middle. Act 1 brief: a messy ask becomes a clear brief. Act 2 evidence: agents dig into data, logs and docs. Act 3 build: agents write the code, often in parallel. Act 4 review: every take gets a human listen. Act 5 ship and learn: ship small, watch the field, teach the crew. Then the loop starts again.</desc>
+<defs>
+<clipPath id="card"><rect width="{W}" height="{H}" rx="18"/></clipPath>
+<radialGradient id="core"><stop offset="0" stop-color="{GREEN}" stop-opacity=".28"/><stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></radialGradient>
+</defs>
 <style>
 .march{{animation:march 1.6s linear infinite}}
 @keyframes march{{to{{stroke-dashoffset:-28}}}}
-.fw{{animation:pop 2.4s ease-out infinite}}
-@keyframes pop{{0%{{transform:scale(.2);opacity:0}}20%{{opacity:1}}70%{{transform:scale(1);opacity:.9}}100%{{transform:scale(1.15);opacity:0}}}}
+.orbit{{animation:spin 12s linear infinite}}
+@keyframes spin{{to{{transform:rotate(360deg)}}}}
+.core{{animation:breathe 3.2s ease-in-out infinite}}
+@keyframes breathe{{0%,100%{{opacity:1}}50%{{opacity:.55}}}}
 {REDUCED}
 </style>
 <g clip-path="url(#card)">
 <rect width="{W}" height="{H}" fill="{PANEL}"/>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="17" fill="none" stroke="#2B2B4D"/>
-<path d="{path}" fill="none" stroke="#24244A" stroke-width="10" stroke-linecap="round"/>
-<path class="march" d="{path}" fill="none" stroke="{GREEN}" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 13"/>
-<polygon points="470,{ys[2]-8} 486,{ys[2]} 470,{ys[2]+8}" fill="{GREEN}"/>
-<text x="100" y="{ys[0]-46}" font-family="{SANS}" font-size="12" font-weight="700" letter-spacing="3" fill="{CYAN}">ZONE 1 · BACKSTAGE · UNDERSTAND &amp; BUILD</text>
-<text x="800" y="{ys[1]-50}" text-anchor="end" font-family="{SANS}" font-size="12" font-weight="700" letter-spacing="3" fill="{AMBER}">ZONE 2 · THE ENVIRONMENTS · SHIP IT</text>
-<text x="100" y="{ys[2]-50}" font-family="{SANS}" font-size="12" font-weight="700" letter-spacing="3" fill="{PINK}">ZONE 3 · MAIN STAGE · GO LIVE</text>
+<text x="44" y="56" font-family="{DISPLAY}" font-size="24" font-weight="800" letter-spacing="4" fill="{INK}">THE SHOW LOOP</text>
+<text x="856" y="55" text-anchor="end" font-family="{SANS}" font-size="12" letter-spacing="3" fill="{MUTED}">FIVE ACTS · ON REPEAT</text>
+<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="#24244A" stroke-width="12"/>
+<circle class="march" cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{GREEN}" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 13"/>
+{''.join(chev)}
+<g class="orbit" style="transform-origin:{cx}px {cy}px"><circle cx="{cx}" cy="{cy-R}" r="16" fill="{AMBER}" opacity=".25"/><circle cx="{cx}" cy="{cy-R}" r="6" fill="{AMBER}"/></g>
+<circle class="core" cx="{cx}" cy="{cy}" r="86" fill="url(#core)"/>
+<circle cx="{cx}" cy="{cy}" r="70" fill="{PANEL}" stroke="#2B2B4D"/>
+<text x="{cx}" y="{cy-20}" text-anchor="middle" font-family="{SANS}" font-size="10.5" font-weight="700" letter-spacing="3" fill="{MUTED}">THE CONDUCTOR</text>
+<text x="{cx}" y="{cy+12}" text-anchor="middle" font-family="{DISPLAY}" font-size="32" font-weight="800" letter-spacing="2" fill="{INK}">HUMAN</text>
+<text x="{cx}" y="{cy+33}" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="3.5" fill="{GREEN}">IN THE LOOP</text>
 {''.join(nodes)}
-<text x="500" y="{ys[2]+9}" font-family="{DISPLAY}" font-size="26" font-weight="800" letter-spacing="2" fill="{INK}">SHOWTIME</text>
-{''.join(fw)}
+<text x="{cx}" y="462" text-anchor="middle" font-family="{SANS}" font-size="12.5" fill="{MUTED}">↻  every loop leaves the crew a little sharper</text>
 </g>
 </svg>
 '''
-    write("route.svg", svg)
+    write("loop.svg", svg)
 
 
 # ---------------------------------------------------------------- set times
 def settimes():
     W = 900
     acts = [
-        ("09:00", "OPENING ACT", 'Scan Jira, write the "Open (on us)" list', CYAN),
-        ("09:30", "SOUNDCHECK", "Check yesterday's field issue against real data", CYAN),
-        ("11:00", "MAIN SET", "Branch, code, try it against a mock API", GREEN),
-        ("14:00", "PR × 3", "development → beta → master", GREEN),
-        ("16:00", "SURPRISE GUEST", 'The venue says "terminal not found" → into the logs', PINK),
-        ("17:30", "THE RECONCILIATION", "Invoices and reports, down to the last cent", AMBER),
-        ("18:30", "ENCORE", "Clean up closed tasks, write tomorrow's list", AMBER),
+        ("09:00", "OPENING ACT", "Agents report in: what changed, what's waiting on us", CYAN),
+        ("10:00", "BRIEFING", "Today's asks become clear, testable briefs", CYAN),
+        ("11:00", "PARALLEL SETS", "Several agents, several stages, one conductor", GREEN),
+        ("14:00", "LISTENING ROOM", "Every take gets reviewed before it's released", GREEN),
+        ("16:00", "SURPRISE GUEST", "Something odd in the field → evidence first, then the fix", PINK),
+        ("17:30", "RELEASE", "Ship small, ship safe, tell the people who asked", AMBER),
+        ("18:30", "ENCORE", "Lessons go into the crew's memory, branches go in the bin", AMBER),
     ]
     y0, step = 108, 42
     H = y0 + step * len(acts) + 6
@@ -328,8 +340,8 @@ def settimes():
                 f'<text x="816" y="{y-0.5}" font-family="{SANS}" font-size="11.5" font-weight="800" letter-spacing="1.5" fill="{PINK}">LIVE</text></g>'
             )
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">Set times: a weekday, roughly</title>
-<desc id="d">A festival timetable. 09:00 opening act: scan Jira, write the Open (on us) list. 09:30 soundcheck: check yesterday's field issue against real data. 11:00 main set: branch, code, try it against a mock API. 14:00 PR times three: development, beta, master. 16:00 surprise guest, live: the venue says terminal not found, into the logs. 17:30 the reconciliation: invoices and reports, down to the last cent. 18:30 encore: clean up closed tasks, write tomorrow's list.</desc>
+<title id="t">Set times: a day with the crew</title>
+<desc id="d">A festival timetable of a day with a crew of AI agents. 09:00 opening act: agents report in. 10:00 briefing: today's asks become clear, testable briefs. 11:00 parallel sets: several agents, several stages, one conductor. 14:00 listening room: every take gets reviewed before release. 16:00 surprise guest, live: something odd in the field, evidence first, then the fix. 17:30 release: ship small, ship safe. 18:30 encore: lessons go into the crew's memory, branches go in the bin.</desc>
 <defs><clipPath id="card"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs>
 <style>
 .live{{animation:pulse 1.4s ease-in-out infinite}}
@@ -340,7 +352,7 @@ def settimes():
 <rect width="{W}" height="{H}" fill="{PANEL}"/>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="17" fill="none" stroke="#2B2B4D"/>
 <text x="44" y="50" font-family="{DISPLAY}" font-size="24" font-weight="800" letter-spacing="4" fill="{INK}">SET TIMES</text>
-<text x="856" y="49" text-anchor="end" font-family="{SANS}" font-size="12" letter-spacing="3" fill="{MUTED}">MAIN STAGE · A WEEKDAY, ROUGHLY</text>
+<text x="856" y="49" text-anchor="end" font-family="{SANS}" font-size="12" letter-spacing="3" fill="{MUTED}">MAIN STAGE · A DAY WITH THE CREW</text>
 <line x1="44" y1="66" x2="856" y2="66" stroke="{MUTED}" stroke-opacity=".3"/>
 {''.join(rows)}
 </g>
@@ -354,21 +366,22 @@ def ticket():
     rng = random.Random(585)
     W, H = 900, 320
     CREAM, TINK, TMUTED = "#FBF6EA", "#14122A", "#6B6680"
-    G2, P2, A2, C2 = "#0E9F7B", "#E0367F", "#E8930F", "#1497B5"
+    G2, P2 = "#0E9F7B", "#E0367F"
     top, bot, px = 20, 300, 680
     shape = (f"M40,{top} H{px-16} A16,16 0 0 0 {px+16},{top} H860 Q880,{top} 880,{top+20} V{bot-20} "
              f"Q880,{bot} 860,{bot} H{px+16} A16,16 0 0 0 {px-16},{bot} H40 Q20,{bot} 20,{bot-20} V{top+20} Q20,{top} 40,{top} Z")
-    total, parts = 585, [("Admin panel", 302, G2), ("Mobile web", 178, A2), ("API", 105, C2)]
-    bx, bw, by = 50, 600, 226
-    seg, legend, cx, lx = [], [], bx, bx
-    for name, v, col in parts:
-        w = bw * v / total
-        seg.append(f'<rect x="{cx:.1f}" y="{by}" width="{w:.1f}" height="12" fill="{col}"/>')
-        cx += w
-        label = f"{name} {v}"
-        legend.append(f'<rect x="{lx}" y="{by+24}" width="10" height="10" rx="2" fill="{col}"/>'
-                      f'<text x="{lx+16}" y="{by+33.5}" font-family="{SANS}" font-size="12.5" fill="{TINK}">{esc(name)} <tspan font-weight="800">{v}</tspan></text>')
-        lx += 16 + len(label) * 7.2 + 26
+    months = [("AUG", 107), ("SEP", 71), ("OCT", 130), ("NOV", 202), ("DEC", 75)]
+    base, maxh, x0, step, bw = 264, 40, 50, 124, 80
+    cols = []
+    for k, (m, v) in enumerate(months):
+        h = maxh * v / 202
+        x = x0 + k * step
+        col = P2 if m == "NOV" else G2
+        cols.append(
+            f'<rect x="{x}" y="{base-h:.1f}" width="{bw}" height="{h:.1f}" rx="4" fill="{col}"/>'
+            f'<text x="{x+bw/2}" y="{base-h-6:.1f}" text-anchor="middle" font-family="{SANS}" font-size="11.5" font-weight="800" fill="{TINK}">{v}</text>'
+            f'<text x="{x+bw/2}" y="{base+16}" text-anchor="middle" font-family="{SANS}" font-size="10.5" font-weight="700" letter-spacing="2" fill="{TMUTED}">{m}</text>'
+        )
     bars, x = [], 716
     while x < 850:
         w = rng.choice([1, 1, 2, 2, 3, 4])
@@ -376,10 +389,9 @@ def ticket():
         x += w + rng.choice([2, 2, 3, 4])
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
 <title id="t">The 2026 shipping tour: a ticket stub of stats</title>
-<desc id="d">Admit one, backstage pass, August to December 2026. 585 pull requests, 116 tasks, 202 pull requests in November. Split: admin panel 302, mobile web 178, API 105. Topics: ticketing, wallets and payments, POS and hotel integrations, e-invoicing, reports, scan-to-order.</desc>
+<desc id="d">Admit one, backstage pass, August to December 2026. 585 pull requests, 116 tasks, 202 pull requests in November. Tour dates, pull requests per month: August 107, September 71, October 130, November 202, December 75.</desc>
 <defs>
 <clipPath id="tk"><path d="{shape}"/></clipPath>
-<clipPath id="bar"><rect x="{bx}" y="{by}" width="{bw}" height="12" rx="6"/></clipPath>
 <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
 <filter id="sh" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".28"/></filter>
 </defs>
@@ -393,16 +405,16 @@ def ticket():
 <rect x="20" y="{top}" width="10" height="{bot-top}" fill="{G2}"/>
 <text x="50" y="64" font-family="{SANS}" font-size="12" font-weight="800" letter-spacing="3" fill="{P2}">ADMIT ONE <tspan fill="{TMUTED}" font-weight="600">· BACKSTAGE PASS</tspan></text>
 <text x="650" y="64" text-anchor="end" font-family="{MONO}" font-size="12" fill="{TMUTED}">AUG → DEC 2026</text>
-<text x="50" y="104" font-family="{DISPLAY}" font-size="30" font-weight="800" letter-spacing="1" fill="{TINK}">THE 2026 SHIPPING TOUR</text>
-<text x="50" y="172" font-family="{SANS}" font-size="50" font-weight="800" fill="{G2}">585</text>
-<text x="50" y="196" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="2" fill="{TMUTED}">PULL REQUESTS</text>
-<text x="250" y="172" font-family="{SANS}" font-size="50" font-weight="800" fill="{TINK}">116</text>
-<text x="250" y="196" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="2" fill="{TMUTED}">TASKS</text>
-<text x="450" y="172" font-family="{SANS}" font-size="50" font-weight="800" fill="{P2}">202</text>
-<text x="450" y="196" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="2" fill="{TMUTED}">PRs IN NOVEMBER 🔥</text>
-<g clip-path="url(#bar)">{''.join(seg)}</g>
-{''.join(legend)}
-<text x="50" y="284" font-family="{SANS}" font-size="11.5" fill="{TMUTED}">ticketing · wallets &amp; payments · POS &amp; hotel integrations · e-invoicing · reports · scan-to-order</text>
+<text x="50" y="102" font-family="{DISPLAY}" font-size="30" font-weight="800" letter-spacing="1" fill="{TINK}">THE 2026 SHIPPING TOUR</text>
+<text x="50" y="158" font-family="{SANS}" font-size="46" font-weight="800" fill="{G2}">585</text>
+<text x="50" y="180" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="2" fill="{TMUTED}">PULL REQUESTS</text>
+<text x="250" y="158" font-family="{SANS}" font-size="46" font-weight="800" fill="{TINK}">116</text>
+<text x="250" y="180" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="2" fill="{TMUTED}">TASKS</text>
+<text x="450" y="158" font-family="{SANS}" font-size="46" font-weight="800" fill="{P2}">202</text>
+<text x="450" y="180" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="2" fill="{TMUTED}">PRs IN NOVEMBER 🔥</text>
+<text x="50" y="206" font-family="{SANS}" font-size="10.5" font-weight="700" letter-spacing="2.5" fill="{TMUTED}">TOUR DATES · PRs PER MONTH</text>
+<line x1="50" y1="{base}" x2="626" y2="{base}" stroke="#D9CFB6"/>
+{''.join(cols)}
 <line x1="{px}" y1="{top+22}" x2="{px}" y2="{bot-22}" stroke="#C9BFA6" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
 <text x="788" y="72" text-anchor="middle" font-family="{SANS}" font-size="11" font-weight="700" letter-spacing="3" fill="{TMUTED}">NO.</text>
 <text x="788" y="106" text-anchor="middle" font-family="{MONO}" font-size="28" font-weight="800" fill="{TINK}">0585</text>
@@ -417,7 +429,7 @@ def ticket():
 
 header()
 lineup()
-route()
+loop()
 settimes()
 ticket()
 print("ok", sorted(os.listdir(OUT)))
