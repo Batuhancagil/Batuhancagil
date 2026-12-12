@@ -59,7 +59,7 @@ def header():
             f'fill="url(#beam{i})" style="transform-origin:{x0}px -12px;animation-duration:{dur}s;animation-delay:{delay}s"/>'
         )
     # festoon lights
-    p0, p1, p2 = (0, 14), (450, 92), (900, 14)
+    p0, p1, p2 = (0, 14), (450, 70), (900, 14)
     bulbs = []
     cols = [AMBER, PINK, CYAN, MINT]
     n = 25
@@ -115,8 +115,8 @@ def header():
             f'<rect x="{qx-6}" y="{qy-6}" width="{tile+12}" height="10" fill="{GREEN}" opacity=".18"/></g>')
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">Batuhan Cagil: full-stack developer at EventPayPro</title>
-<desc id="d">A festival night: string lights, stage beams, a crowd with phones up, and a QR code being scanned. Text: Now playing. Batuhan Cagil, full-stack developer at EventPayPro. Tickets at the gate, payments at the bar, QR orders at the table.</desc>
+<title id="t">Batuhan Cagil: AI-native product &amp; project manager and agentic engineer at EventPayPro</title>
+<desc id="d">A festival night: string lights, stage beams, a crowd with phones up, and a QR code being scanned. Text: Now playing. Batuhan Cagil, AI-native product and project manager, agentic engineer at EventPayPro. Tickets at the gate, payments at the bar, QR orders at the table.</desc>
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{NIGHT}"/><stop offset="1" stop-color="#1D1038"/></linearGradient>
 <linearGradient id="beam0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{AMBER}" stop-opacity=".5"/><stop offset="1" stop-color="{AMBER}" stop-opacity="0"/></linearGradient>
@@ -144,17 +144,18 @@ def header():
 <rect width="{W}" height="{H}" fill="url(#haze)"/>
 {stars(rng, 40, W, H, ymax=200, avoid=(30, 70, 620, 250))}
 {''.join(beams)}
-<path d="M0,14 Q450,92 900,14" fill="none" stroke="#3A3A5C" stroke-width="1.5"/>
+<path d="M0,14 Q450,70 900,14" fill="none" stroke="#3A3A5C" stroke-width="1.5"/>
 {''.join(bulbs)}
 {''.join(qr)}
 {scan}
 <text x="{qx + tile/2}" y="{qy + tile + 24}" text-anchor="middle" font-family="{MONO}" font-size="12" letter-spacing="3" fill="{GREEN}">SCAN · TAP · PAY</text>
-<rect x="48" y="84" width="148" height="26" rx="13" fill="{PINK}" fill-opacity=".14" stroke="{PINK}" stroke-opacity=".6"/>
-<circle class="dot" cx="64" cy="97" r="4.5" fill="{PINK}"/>
-<text x="76" y="101.5" font-family="{SANS}" font-size="12" font-weight="700" letter-spacing="2.4" fill="{PINK}">NOW PLAYING</text>
-<text x="46" y="168" font-family="{SANS}" font-size="58" font-weight="800" letter-spacing="1" fill="{INK}">BATUHAN CAGIL</text>
-<text x="48" y="202" font-family="{SANS}" font-size="20" fill="{MUTED}">full-stack developer @ <tspan fill="{GREEN}" font-weight="700">EventPayPro</tspan></text>
-<text x="48" y="232" font-family="{SANS}" font-size="15" fill="{INK}" fill-opacity=".78">Tickets at the gate · payments at the bar · QR orders at the table</text>
+<rect x="48" y="70" width="148" height="26" rx="13" fill="{PINK}" fill-opacity=".14" stroke="{PINK}" stroke-opacity=".6"/>
+<circle class="dot" cx="64" cy="83" r="4.5" fill="{PINK}"/>
+<text x="76" y="87.5" font-family="{SANS}" font-size="12" font-weight="700" letter-spacing="2.4" fill="{PINK}">NOW PLAYING</text>
+<text x="46" y="150" font-family="{SANS}" font-size="58" font-weight="800" letter-spacing="1" fill="{INK}">BATUHAN CAGIL</text>
+<text x="48" y="183" font-family="{SANS}" font-size="20" font-weight="600" fill="{INK}" fill-opacity=".92">AI-native product &amp; project manager</text>
+<text x="48" y="210" font-family="{SANS}" font-size="20" fill="{MUTED}">agentic engineer @ <tspan fill="{GREEN}" font-weight="700">EventPayPro</tspan></text>
+<text x="48" y="238" font-family="{SANS}" font-size="15" fill="{INK}" fill-opacity=".78">Tickets at the gate · payments at the bar · QR orders at the table</text>
 {''.join(crowd)}
 </g>
 </svg>

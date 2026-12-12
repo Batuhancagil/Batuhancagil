@@ -1,10 +1,11 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Batuhan Cagil, full-stack developer at EventPayPro. Tickets at the gate, payments at the bar, QR orders at the table." />
+  <img src="assets/header.svg" width="100%" alt="Batuhan Cagil, AI-native product &amp; project manager and agentic engineer at EventPayPro. Tickets at the gate, payments at the bar, QR orders at the table." />
 </p>
 
 <p align="center">
   <b>The gate scans your QR. The bar takes your card. The table takes your order.</b><br/>
-  I build the software behind those moments at <a href="https://github.com/EventPayPro">EventPayPro</a>, full-stack: admin panel, API and mobile web.
+  I help build the software behind those moments at <a href="https://github.com/EventPayPro">EventPayPro</a>.<br/>
+  AI-native product &amp; project manager by title, agentic engineer by habit: I contribute code across the admin panel, API and mobile web.
 </p>
 
 ---
@@ -13,9 +14,9 @@
 
 Picture a festival night. The bar queue is long, the music is loud, and one card terminal says *"terminal not found."*
 
-Nobody in that queue cares about my pull request. They want a drink. So I don't guess. I read the logs, find the real order, fix it on a branch, and walk the fix through three environments before it goes back on stage.
+Nobody in that queue cares about our pull request. They want a drink. So we don't guess: my AI agents and I read the logs, find the real order, fix it on a branch, and walk the fix through three environments before it goes back on stage.
 
-That's the job. Here's how the show runs. 👇
+This isn't vibe coding. It's **agentic engineering**: the agents write a lot of the code, and I own the evidence, the review and the route to production. Here's how the show runs. 👇
 
 ### 🎟️ The lineup
 
@@ -60,7 +61,7 @@ Every task walks the same path. No shortcuts, not even for "urgent" ones.
 
 ### 🎪 Side stages
 
-After hours I build small things for the people around me. They're pinned below.
+After hours, my agents and I make small tools for the people around me. They're pinned below.
 
 🎲 a virtual tavern for tabletop RPG nights · 📚 two tools for tutors and exam coaching · 🚣 a bot that books the 07:00 rowing class the second it opens · 🎾 a league app for a tennis club
 
